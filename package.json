@@ -1,0 +1,1 @@
+{"name":"nazim-background-studio","version":"0.1.0","private":true,"type":"module","description":"Offline seed-based procedural background generator","scripts":{"test":"node --test","start":"python3 -m http.server 8000"},"license":"MIT"}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nazim Background Studio</title><link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<header><div class="brand"><span class="logo" aria-hidden="true">N</span><div><strong>Nazim Background Studio</strong><small>Offline procedural design tool</small></div></div><a href="README.md">Documentation ↗</a></header>
+<main>
+<section class="intro"><div><h1>Make backgrounds.<br>Make them your own.</h1><p>Choose a visual style and generate original design variations, entirely in your browser.</p></div><span class="local"><i></i> Local rendering</span></section>
+<section class="panel"><h2>Choose a style</h2><div id="styles" class="styles" role="group" aria-label="Background style"></div>
+<div class="settings">
+<label>Palette<select id="palette"><option value="auto">Style default</option><option value="ocean">Ocean ink</option><option value="rose">Rose dusk</option><option value="earth">Warm earth</option><option value="mint">Jade mist</option><option value="violet">Violet night</option></select></label>
+<label>Aspect ratio<select id="ratio"><option value="16:9">Landscape · 16:9</option><option value="1:1">Square · 1:1</option><option value="9:16">Portrait · 9:16</option><option value="4:3">Standard · 4:3</option></select></label>
+<label>Export long edge<select id="resolution"><option value="1920">1920 px</option><option value="2560">2560 px</option><option value="3840">3840 px (4K)</option></select></label>
+<label>Variations<select id="count"><option value="4">4</option><option value="10" selected>10</option><option value="25">25</option><option value="50">50</option><option value="100">100</option><option value="200">200</option></select></label>
+<label>Seed (optional)<input id="seed" type="number" min="0" max="4294967295" step="1" placeholder="Random seed"></label>
+</div><div class="actions"><button id="generate" class="primary">Generate backgrounds</button><button id="manifest" disabled>Export seed manifest</button><span id="status" role="status" aria-live="polite"></span></div></section>
+<section aria-labelledby="gallery-title"><div class="gallery-head"><h2 id="gallery-title">Your variations</h2><span id="summary"></span></div><div id="gallery" class="gallery"></div></section>
+</main><footer>Open source · MIT · No account or API key required</footer>
+<script type="module" src="src/app.js"></script>
+</body></html>
